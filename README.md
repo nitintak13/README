@@ -45,8 +45,8 @@
 <!-- <p align="center">
   <img src= "https://media.giphy.com/media/gPBWuSCMJO5KepMzTw/giphy.gif">
 </p> -->
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nitintak13&theme=nightowl" alt="IIITManjeet" /></p>
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=nitintak13&show_icons=true&locale=en&layout=compact&theme=nightowl" alt="IIITManjeet" /></p>
+<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nitintak13&theme=nightowl" alt="nitintak13" /></p>
+<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=nitintak13&show_icons=true&locale=en&layout=compact&theme=nightowl" alt="nitintak13" /></p>
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=nitintak13&count_private=true"/></p><br>
 
 ### ⚡ Github Stats
